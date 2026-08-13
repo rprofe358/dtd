@@ -11,6 +11,8 @@
     "lint": "eslint .",
     "format": "prettier --write ."
     "homepage": "https://rprofe358.github.io/dtd"
+    "predeploy": "bun run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
